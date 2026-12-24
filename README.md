@@ -8,7 +8,7 @@ Versión pública 2.0 de los Skills pedagógicos para la creación de cuentos y 
 | [Aventureros del Bien](principios-valores-hogar-5-a-6/SKILL.md) | 5 a 6 años | Narración, diálogo y decisiones |
 
 ## Instalación
-Descarga el ZIP individual correspondiente desde la carpeta [descargas](descargas) e impórtalo como Skill personalizado en Claude. Activa el Skill y proporciona la unidad, valor, lectura de referencia y tipo de entregable cuando corresponda.
+Descarga el repositorio mediante Code > Download ZIP, descomprímelo y comprime por separado la carpeta del Skill deseado (que contiene SKILL.md). Importa ese ZIP como Skill personalizado en Claude. Activa el Skill y proporciona la unidad, valor, lectura de referencia y tipo de entregable cuando corresponda.
 
 ## Alcance de la edición pública
 Contiene la metodología, el protocolo común, las reglas narrativas, el formato editorial y ejemplos originales. No incluye el mapa curricular interno ni los escritos originales del doctor. Proporciona las fuentes autorizadas durante el trabajo. No se han realizado pruebas de ejecución en Claude.
